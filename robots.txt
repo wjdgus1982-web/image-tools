@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://image-tools.wjdgus1982.workers.dev/sitemap.xml

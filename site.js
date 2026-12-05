@@ -1,0 +1,1 @@
+const menu=document.querySelector('.menu'); if(menu && matchMedia('(max-width: 700px)').matches) menu.open=false;
