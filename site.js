@@ -1,1 +1,1 @@
-const menu=document.querySelector('.menu'); if(menu && matchMedia('(max-width: 700px)').matches) menu.open=false;
+const menu=document.querySelector('.menu');if(menu){document.addEventListener('click',e=>{if(!menu.contains(e.target))menu.open=false});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.open){menu.open=false;menu.querySelector('summary').focus()}})}
